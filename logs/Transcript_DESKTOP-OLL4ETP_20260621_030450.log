@@ -1,0 +1,61 @@
+﻿**********************
+Inicio de la transcripción de Windows PowerShell
+Hora de inicio: 20260621030450
+Nombre de usuario: DESKTOP-OLL4ETP\Ivanboss
+Usuario RunAs: DESKTOP-OLL4ETP\Ivanboss
+Nombre de la configuración: 
+Máquina: DESKTOP-OLL4ETP (Microsoft Windows NT 10.0.26200.0)
+Aplicación host: powershell.exe -NoProfile -ExecutionPolicy Bypass -File G:\Mi unidad\Apps\12 cauers4ever Corp Vf Indra\cauers4ever_CORP_v1.1_SECUX_GitHub_ready\cauers4ever Corp Vf Indra vfinal\Cauers4ever_CORP.ps1
+Id. de proceso: 2836
+PSVersion: 5.1.26100.8655
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.8655
+BuildVersion: 10.0.26100.8655
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+7       F78 0         %0%  ~A0     @AA   |8       5     < &7 6 8 >  =    /^ :0 !
+   4 1   B   BC  9 ~E > 39      1  & 67  4 1    1 +| @   E?   %   4    E05    4
+ 1 2 #        \  \> ?6   7 7 DD       *        3% 2 E       &       1     =   0C
+0 D %   + -    0 D   @     %  ! %^   ?8?D>   ~   9   &  ~  @  8 A ? EF  \ &  92;
+ + 5    =   <7   =       0>  #0      6 :    !   0   2#   &> 8   6    *2 %     &
+: ;@  ~  E     B   :. 7     F         /6%  E | ? =  &       *?   6  F9       ~
+
+  |=============================================================|
+  |   CAUERS4EVER  -  USO CORPORATIVO AUTORIZADO               |
+  |=============================================================|
+
+  Autor    : Ivan Roig
+  Version  : 1.1 CORP   Build: C4E-CORP-2026-SECUX-002
+  Licencia : Uso personal autorizado - prohibida redistribucion sin permiso
+
+  AVISO LEGAL DE USO
+
+  Esta herramienta esta autorizada EXCLUSIVAMENTE para:
+   - Tecnicos IT con acceso autorizado por la organizacion
+   - Soporte tecnico en equipos de la empresa
+   - Diagnostico, reparacion y mantenimiento oficial
+
+  ACCIONES QUE REQUIEREN AUTORIZACION PREVIA:
+   [!] Bloquear IPs en firewall (modulo NetWatch [20])
+   [!] Instalar software (modulo Winget [7])
+   [!] Modificar enrolamiento AD/Intune (modulo [15])
+   [!] Sacar equipos del dominio o de Intune
+
+  ACCIONES PROHIBIDAS SIN ORDEN ESCRITA:
+   [X] Desinstalar software corporativo
+   [X] Modificar politicas de GPO
+   [X] Acceder a datos de otros usuarios
+   [X] Compartir informes fuera del equipo IT autorizado
+
+  REGISTRO Y AUDITORIA:
+  Todas las acciones quedan registradas en el log de sesion.
+  Log: G:\Mi unidad\Apps\12 cauers4ever Corp Vf Indra\cauers4ever_CORP_v1.1_SECUX_GitHub_ready\cauers4ever Corp Vf Indra vfinal\logs\Cauers4ever_DESKTOP-OLL4ETP_20260621_030450.log
+
+  |=============================================================|
+  |  Al continuar confirmas que tienes autorizacion para usar   |
+  |  esta herramienta en este equipo y en este momento.         |
+  |=============================================================|
+
